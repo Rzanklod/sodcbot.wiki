@@ -5,6 +5,7 @@ Skład grupy: Antoni Zuchora, Wojciech Kobacki
 Technologie:
 - nodejs
 - javascript
+- discord.js
 - ...
 
 Główne funkcje:
